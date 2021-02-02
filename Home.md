@@ -9,3 +9,4 @@
 
 ## Project Idea 2: Pathfinding Visualization of the A* Algorithm
 * Cool but this would be a complex project.
+* Take it from script to application
