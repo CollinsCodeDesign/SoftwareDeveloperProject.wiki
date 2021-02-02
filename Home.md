@@ -2,6 +2,7 @@
 
 ## Project Idea 1: Face and eye detector
 * Interesting but I need ideas where to go with this
+* Take it from script to application
 
 ## Project Idea 1.1: Text extractor from Image
 * This can be an extra or add-on feature 
