@@ -6,5 +6,5 @@ The application will detect a face and eyes. Other features may be added later. 
 ## Requirements
 This will require a usb camera or a webcam. It will function in a python environment with the package opencv-python installed. The operating system it will run on will be Windows 10 or ubuntu. One of the operating systems will be cut later due to time constraints. 
 ## Feasibility
-The project will require some work, but it is attainable. Python is a very diverse programming language that works for most applications. Most computers and phones have cameras that can be used with this software. It will not be work with phones at this time, but may do so in the future. This software will run on a computer by using the webcam. Time constraints may cause the project to cut features and add-ons.
+The project will require some work, but it is attainable. Python is a very diverse programming language that works for most applications. Most computers and phones have cameras that can be used with this software. It will not be able to work with phones at this time, but may do so in the future. This software will run on a computer by using the webcam. Time constraints may cause the project to cut features and add-ons.
 
