@@ -1,6 +1,5 @@
 Meeting Date:
 
-September 16, 2020
 
 Duration:
 
