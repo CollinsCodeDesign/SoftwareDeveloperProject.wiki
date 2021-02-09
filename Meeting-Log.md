@@ -22,7 +22,3 @@ We are working on the project proposal.
 
 Upcoming Tasks:
 Practice project proposal presentation.
-***
-
-***
-jj
