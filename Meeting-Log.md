@@ -21,5 +21,5 @@ We are working on the project proposal.
 Upcoming Tasks:
 Practice project proposal presentation.
 ***
-Tentative 2/11/2021 meeting date
+2/11/2021 meeting date
 ======
