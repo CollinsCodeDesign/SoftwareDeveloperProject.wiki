@@ -1,11 +1,11 @@
-Meeting Date:
+Meeting Date: 2/11/2021
 
 
-Duration:
+Duration:20 minutes
 
 
 
-Absent:
+Absent:noone
 
 
 
