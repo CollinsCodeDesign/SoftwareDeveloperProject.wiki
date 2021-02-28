@@ -35,3 +35,17 @@ Current tasks: We are working on building the application.
 
 Upcoming Tasks: Creating the buttons for the application.
 ***
+Meeting Date: 2/25/2021
+
+Duration:20 minutes
+
+Absent:noone
+
+Meeting Summary:
+
+Items discussed: We discussed the user stories.
+
+Current tasks: We are working on the user stories.
+
+Upcoming Tasks: Features to implement in the application.
+***
