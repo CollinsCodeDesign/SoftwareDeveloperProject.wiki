@@ -63,3 +63,17 @@ Current tasks: We are working on the design documentation.
 
 Upcoming Tasks: Features to implement in the application.
 ***
+Meeting Date: 3/11/2021
+
+Duration:20 minutes
+
+Absent:noone
+
+Meeting Summary:
+
+Items discussed: We discussed phase 1 coding.
+
+Current tasks: We are working on the phase 1 coding.
+
+Upcoming Tasks: Features to implement in the application.
+***
