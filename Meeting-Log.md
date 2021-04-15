@@ -132,3 +132,17 @@ Items discussed: We discussed phase 2 coding.
 Current tasks: We are working on the phase 2 coding.
 
 Upcoming Tasks: Additional features to implement in the application.
+***
+Meeting Date: 4/13/2021
+
+Duration:10 minutes
+
+Absent:noone
+
+Meeting Summary:
+
+Items discussed: We discussed fixing bugs.
+
+Current tasks: We are working on bug fixes.
+
+Upcoming Tasks: Finishing up debugging.
